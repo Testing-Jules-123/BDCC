@@ -1,4 +1,4 @@
-# Broken Dreams Correctional Center
+# Broken Dreams Correctional Center MODs
 Text based game about being a prisoner in a space prison with a lot of adult themes. Working title is Broken Dreams Correctional Center or BDCC for short
 
 ### [More info about the game here](https://rahimew.itch.io/bdcc)
